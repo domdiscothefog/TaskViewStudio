@@ -1,0 +1,30 @@
+LIZENZVEREINBARUNG – TaskView Studio
+© 2026 Dominik Kranich
+
+Bitte lesen Sie diese Bedingungen. Mit der Installation oder Nutzung von TaskView Studio erklären Sie sich mit ihnen einverstanden.
+
+1. Nutzungsrecht
+Sie erhalten das einfache, nicht übertragbare und nicht ausschließliche Recht, TaskView Studio auf Ihren eigenen Rechnern zu installieren und zu nutzen. Das Recht gilt für geo-konzept, deren Mitarbeiter sowie für Kunden und Geschäftspartner, denen die Software ausdrücklich zur Verfügung gestellt wurde.
+
+2. Was nicht erlaubt ist
+Ohne vorherige schriftliche Zustimmung des Urhebers ist es nicht erlaubt,
+- die Software oder das Setup an Dritte weiterzugeben, zu verkaufen, zu vermieten oder öffentlich zum Download anzubieten,
+- die Software zu verändern, zurückzuentwickeln (Reverse Engineering) oder zu dekompilieren, soweit das Gesetz dies nicht zwingend erlaubt,
+- Urheberrechtsvermerke und Herstellerangaben zu entfernen.
+
+3. Eigentum
+Die Software und alle Rechte daran bleiben beim Urheber. Es wird nur das oben genannte Nutzungsrecht eingeräumt.
+
+4. Ihre Daten
+TaskView Studio arbeitet auf Ihrem Rechner. Ihre Felddaten (TASKDATA, Shape, KML) werden nicht an den Urheber übermittelt. Für die Update-Suche fragt das Programm bei GitHub nach der neuesten Version und lädt auf Wunsch das Setup herunter; dabei werden keine Felddaten übertragen. Die Update-Suche lässt sich in den Einstellungen abschalten. Für das Luftbild in der Vorschau werden Kartendienste im Internet abgefragt (Lage der angezeigten Felder, nur wenn das Luftbild eingeschaltet ist).
+
+5. Haftung
+Die Software wird in dem Zustand überlassen, in dem sie sich befindet. Flächen und Umwandlungen sind berechnet und sollten vor dem Einsatz auf dem Lenksystem geprüft werden; nicht alle Ausgabeformate sind an Geräten getestet. Die Haftung ist, soweit gesetzlich zulässig, auf Vorsatz und grobe Fahrlässigkeit beschränkt; die Haftung für die Verletzung von Leben, Körper und Gesundheit sowie nach dem Produkthaftungsgesetz bleibt unberührt. Sichern Sie Ihre Originaldaten, bevor Sie Dateien bearbeiten.
+
+6. Beendigung
+Das Nutzungsrecht endet, wenn Sie gegen diese Bedingungen verstoßen. Sie müssen die Software dann deinstallieren.
+
+7. Schlussbestimmungen
+Es gilt deutsches Recht. Sollte eine Bestimmung unwirksam sein, bleiben die übrigen wirksam.
+
+Hinweis: Dies ist ein Entwurf ohne rechtliche Prüfung. Lassen Sie den Text vor der Weitergabe an Kunden juristisch prüfen.
